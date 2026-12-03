@@ -24,7 +24,8 @@
     "zoomFactor": 0.444851599888665,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor"
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
   },
   "objectsGroups": [],
   "variables": [],
@@ -132,15 +133,16 @@
     },
     {
       "angle": 0,
-      "customSize": false,
-      "height": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 1082,
       "keepRatio": true,
       "layer": "Layer",
       "name": "NightBG",
       "persistentUuid": "84a0e560-1379-464d-a598-d69d77f205d5",
-      "width": 0,
+      "width": 1918,
       "x": -1,
-      "y": 3,
+      "y": 1,
       "zOrder": 7,
       "numberProperties": [],
       "stringProperties": [],
@@ -647,6 +649,7 @@
       ]
     },
     {
+      "disabled": true,
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [
         {
@@ -700,8 +703,59 @@
     },
     {
       "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [],
-      "actions": []
+      "conditions": [
+        {
+          "type": {
+            "value": "ButtonStates::ButtonFSM::IsClicked"
+          },
+          "parameters": [
+            "print",
+            "ButtonFSM",
+            ""
+          ]
+        }
+      ],
+      "actions": [],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "inlineCode": [
+            "try {",
+            "  const game = runtimeScene.getGame();",
+            "  const canvas = game.getRenderer().getCanvas();",
+            "  const pixi = game.getRenderer().getPIXIRenderer",
+            "    ? game.getRenderer().getPIXIRenderer()",
+            "    : null;",
+            "",
+            "  // Force a fresh draw so the canvas isn't blank.",
+            "  if (pixi && runtimeScene.getRenderer().getPIXIContainer) {",
+            "    pixi.render(runtimeScene.getRenderer().getPIXIContainer());",
+            "  }",
+            "",
+            "  canvas.toBlob((blob) => {",
+            "    if (!blob) {",
+            "      alert(\"Screenshot failed: could not create the image.\");",
+            "      return;",
+            "    }",
+            "    const url = URL.createObjectURL(blob);",
+            "    const link = document.createElement(\"a\");",
+            "    link.href = url;",
+            "    link.download = \"BinaryBlitzResults.png\";",
+            "    document.body.appendChild(link);",
+            "    link.click();",
+            "    link.remove();",
+            "    setTimeout(() => URL.revokeObjectURL(url), 10000);",
+            "  }, \"image/png\");",
+            "} catch (e) {",
+            "  alert(\"Screenshot failed: \" + e.name + \" - \" + e.message);",
+            "}",
+            ""
+          ],
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": false
+        }
+      ]
     }
   ],
   "layers": [
