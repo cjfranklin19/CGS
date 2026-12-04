@@ -7399,6 +7399,10 @@
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/naming-scene"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/decimal---binary4bit"
     },
     {
@@ -7484,6 +7488,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/post-question-cumulative"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/endgame-results"
     },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -7604,6 +7612,9 @@
         "itemName": "transition scene"
       },
       {
+        "itemName": "naming scene"
+      },
+      {
         "itemName": "Decimal - Binary(4bit)"
       },
       {
@@ -7668,6 +7679,9 @@
       },
       {
         "itemName": "Post-Question cumulative"
+      },
+      {
+        "itemName": "endgame results"
       },
       {
         "itemName": "Game Over Screen"
