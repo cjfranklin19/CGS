@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -7129,6 +7129,50 @@
         "lineHeight": 0,
         "color": "150;198;146"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "name",
+      "persistentUuid": "a8427a10-be11-49c5-b481-a3ed159e7ca1",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "PlayerName",
+      "font": "Not Jam Mono Clean15.ttf",
+      "textAlignment": "left",
+      "characterSize": 65,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "PlayerName",
+        "font": "Not Jam Mono Clean15.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 65,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -7196,6 +7240,9 @@
       },
       {
         "objectName": "Timer"
+      },
+      {
+        "objectName": "name"
       }
     ]
   },
@@ -7370,6 +7417,75 @@
       "persistentUuid": "917a8bfa-9708-4a46-b904-82f2c94810ba",
       "type": "string",
       "value": ""
+    },
+    {
+      "name": "nameVAR",
+      "persistentUuid": "9df5340f-850e-4587-9f21-df0bd5b53f4a",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "DecBin_accuracy",
+      "persistentUuid": "53d464d9-7a35-4ebe-8466-078480f996df",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "DecBinTimed_accuracy",
+      "persistentUuid": "226b809d-6d4b-473c-9875-5e8a519ab75c",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "DecBin8bit_accuracy",
+      "persistentUuid": "bb6cd319-1d71-462c-831c-f2239751c9aa",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "BinDec_accuracy",
+      "persistentUuid": "cf263523-7fe0-4937-9406-6437993d7b64",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "BinHex_accuracy",
+      "persistentUuid": "8bd7864b-683c-43df-ba32-bd0e2681c90d",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "BinHexTimed_accuracy",
+      "persistentUuid": "30d08977-a615-45fb-bb55-4bc013bdd491",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "HecBin_accuracy",
+      "persistentUuid": "2f380d34-29fb-470b-aa7e-03a6feb0cb11",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "BinOct_accuracy",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "OctBin_accuracy",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "_1comp_accuracy2",
+      "persistentUuid": "eeeb3199-7c49-4cfe-87b0-72e5c45de671",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "cumul_accuracy",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [
@@ -7822,6 +7938,43 @@
       "referenceTo": "/eventsFunctionsExtensions/buttonstates"
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "PanelSpriteButton"
+          },
+          {
+            "itemName": "LeaderboardDialog"
+          },
+          {
+            "itemName": "TweenIntoView"
+          },
+          {
+            "itemName": "PanelSpriteContinuousBar"
+          },
+          {
+            "itemName": "BaseConversion"
+          },
+          {
+            "itemName": "AutoTyping"
+          },
+          {
+            "itemName": "PanelSpriteSlider"
+          },
+          {
+            "itemName": "ButtonStates"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,

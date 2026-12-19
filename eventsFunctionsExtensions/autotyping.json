@@ -10,7 +10,7 @@
   "name": "AutoTyping",
   "previewIconUrl": "https://resources.gdevelop-app.com/assets/Icons/typewriter.svg",
   "shortDescription": "Typewriter text reveal effect, one letter at a time. For Text/BitmapText objects.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": [
     "Reveal a text one letter after the other (a \"typewriter\" effect).",
     "",
@@ -51,6 +51,11 @@
       "name": "AutoTyping",
       "objectType": "",
       "previewIconUrl": "",
+      "searchPhrases": [
+        "text appears letter by letter",
+        "typewriter effect for dialogues",
+        "RPG style message box text"
+      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -412,7 +417,7 @@
                     "Object",
                     "Text",
                     "=",
-                    "SubStr(FullText, 0, StrFindFrom(FullText, \" \", StrLength(TypedText) + 1))"
+                    "SubStr(FullText, 0, min(StrFindFrom(FullText + \" \", \" \", StrLength(TypedText) + 1), StrFindFrom(FullText + NewLine(), NewLine(), StrLength(TypedText) + 1)))"
                   ]
                 }
               ],
